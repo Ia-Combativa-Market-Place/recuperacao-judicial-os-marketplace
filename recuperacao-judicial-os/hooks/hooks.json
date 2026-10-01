@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'recuperacao-judicial-os carregado — advogado do devedor ou do credor; apoio documental com corpus local, revisão humana obrigatória; controles por instrução, sem auditoria automática no hook'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "recuperacao-judicial-os",
+  "description": "Apoio documental ao advogado do devedor ou do credor na recuperação judicial, com corpus local e revisão humana.",
+  "owner": {
+    "name": "Luis Sbroggio",
+    "email": "luis@sbroggio.io"
+  },
+  "plugins": [
+    {
+      "name": "recuperacao-judicial-os",
+      "source": "./",
+      "description": "Apoio documental ao advogado do devedor ou do credor na recuperação judicial, com corpus local e revisão humana.",
+      "author": {
+        "name": "Luis Sbroggio",
+        "email": "luis@sbroggio.io"
+      }
+    }
+  ]
+}

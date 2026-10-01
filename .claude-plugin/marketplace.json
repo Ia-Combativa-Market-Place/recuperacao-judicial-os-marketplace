@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "recuperacao-judicial-os-marketplace",
+  "description": "Apoio ao advogado do devedor ou do credor na recuperação judicial empresarial geral, com corpus local, fontes e minutas para revisão humana.",
+  "owner": {
+    "name": "Sbroggio Advocacia & IA Combativa"
+  },
+  "plugins": [
+    {
+      "name": "recuperacao-judicial-os",
+      "source": "./recuperacao-judicial-os",
+      "description": "Apoio ao advogado do devedor ou do credor na recuperação judicial empresarial geral, com corpus local, fontes e minutas para revisão humana.",
+      "author": {
+        "name": "Sbroggio Advocacia & IA Combativa"
+      }
+    }
+  ]
+}
