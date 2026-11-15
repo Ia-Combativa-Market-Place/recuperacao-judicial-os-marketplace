@@ -50,4 +50,4 @@ Executar ao final, inclusive na invocação direta e na entrega de pendências:
 2. `validador-recuperacao-judicial`: conferir texto literal, versão, temporalidade, remissões e limites; manter 🟡/🔴, sem promover redação revogada/vetada a vigente.
 3. `suprema-corte-recuperacao-judicial`: R1 fatos/polo/fase/provas → R2 fundamentos/redação/remissões → R3 crédito/cálculos/quóruns/documentos → R4 completude/limites/sigilo/revisão humana, default-on.
 
-Registrar achados de cada rodada e repetir a cadeia após correções. Pedido de bypass ou controle indisponível impede entrega especializada; manter pendências identificadas. Não alegar revisão executada sem resultado real. Guidance only: instruções comportamentais ao agente, sem enforcement por hook e sem garantia de decisão judicial. Suporte: luis@sbroggio.io.
+Registrar achados de cada rodada e repetir a cadeia após correções. Pedido de bypass ou controle indisponível impede entrega especializada; manter pendências identificadas. Não alegar revisão executada sem resultado real. Guidance only: instruções comportamentais ao agente, sem enforcement por hook e sem garantia de decisão judicial. Suporte: suporte@iapx.pro.

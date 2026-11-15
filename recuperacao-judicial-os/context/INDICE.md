@@ -1,6 +1,6 @@
 # Índice — CRJ · recuperação judicial e extrajudicial
 
-Cópia NFC do original capturado em `/Users/luissbroggio/AIOX-enterprise/apps/plugins-ia-combativa/_planning/recuperacao/context-draft/`. Texto idêntico ao original após NFC, sem reescrita de dispositivos. Captura original em 01/10/2026, exclusivamente de páginas oficiais do Planalto, HTTP 200 em seis fontes. Nenhum agregador ou reescrita do conteúdo legal. Fonte, URL, data, decodificação, SHA-256 do HTML e método constam em cada anexo; `manifesto-captura.json` registra contagens e hashes dos corpos finais.
+Cópia NFC do original capturado em `<fonte-privada>/recuperacao/context-draft/`. Texto idêntico ao original após NFC, sem reescrita de dispositivos. Captura original em 01/10/2026, exclusivamente de páginas oficiais do Planalto, HTTP 200 em seis fontes. Nenhum agregador ou reescrita do conteúdo legal. Fonte, URL, data, decodificação, SHA-256 do HTML e método constam em cada anexo; `manifesto-captura.json` registra contagens e hashes dos corpos finais.
 
 ## Anexos
 
@@ -53,4 +53,4 @@ A busca `rg` acima deve retornar vazia (exit code 1 significa ausência de corre
 
 ## Cópia de uso do plugin
 
-Esta cópia foi normalizada para NFC em 01/10/2026 conforme a recomendação RCRJ. O original verbatim permanece preservado em `/Users/luissbroggio/AIOX-enterprise/apps/plugins-ia-combativa/_planning/recuperacao/context-draft/`. As contagens da tabela correspondem aos corpos NFC; o manifesto também preserva as contagens originais. Consulte `NORMALIZACAO.md` e os hashes derivados no manifesto. As afirmações de ausência de normalização acima descrevem o snapshot original, não esta cópia.
+Esta cópia foi normalizada para NFC em 01/10/2026 conforme a recomendação RCRJ. O original verbatim permanece preservado em `<fonte-privada>/recuperacao/context-draft/`. As contagens da tabela correspondem aos corpos NFC; o manifesto também preserva as contagens originais. Consulte `NORMALIZACAO.md` e os hashes derivados no manifesto. As afirmações de ausência de normalização acima descrevem o snapshot original, não esta cópia.

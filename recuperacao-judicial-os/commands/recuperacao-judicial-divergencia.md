@@ -17,4 +17,4 @@ Ao final, executar obrigatoriamente `anti-alucinacao-recuperacao-judicial` → `
 
 Entregar saída específica com matriz `requisito → prova → arquivo/trecho → fundamento literal → responsável → situação`, fatos/inferências, cálculo reexecutável, contraponto, lacunas e próxima providência. Estado: `MINUTA PARA REVISÃO HUMANA`, `PENDENTE DE PROVA`, `PENDENTE DE FONTE`, `BLOQUEADO` ou `FORA DO RECORTE`; nenhum estado substitui decisão externa ou revisão humana.
 
-Suporte: luis@sbroggio.io.
+Suporte: suporte@iapx.pro.

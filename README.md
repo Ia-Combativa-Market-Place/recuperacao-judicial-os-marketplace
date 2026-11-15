@@ -16,4 +16,4 @@ Administrador judicial, recuperação judicial do produtor rural (inclusive pelo
 
 O marketplace e o plugin seguem a licença comercial de uso em [LICENSE](LICENSE), reproduzida em [LICENCA](recuperacao-judicial-os/LICENCA).
 
-Suporte técnico: luis@sbroggio.io.
+Suporte técnico: suporte@iapx.pro.

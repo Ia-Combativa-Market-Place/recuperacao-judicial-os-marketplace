@@ -1,6 +1,6 @@
 # Proveniência da cópia NFC
 
-Cópia derivada em 01/10/2026 por `unicodedata.normalize('NFC', texto)` segundo a recomendação RCRJ. O original verbatim permanece preservado em `/Users/luissbroggio/AIOX-enterprise/apps/plugins-ia-combativa/_planning/recuperacao/context-draft/`; os 12 anexos desta cópia são idênticos ao original após NFC; a cópia não é uma nova coleta nem certifica atualidade jurídica.
+Cópia derivada em 01/10/2026 por `unicodedata.normalize('NFC', texto)` segundo a recomendação RCRJ. O original verbatim permanece preservado em `<fonte-privada>/recuperacao/context-draft/`; os 12 anexos desta cópia são idênticos ao original após NFC; a cópia não é uma nova coleta nem certifica atualidade jurídica.
 
 Sete anexos tiveram bytes alterados exclusivamente por composição Unicode. Números, negadores, ressalvas, ordem, linhas e tachados foram preservados. As notas dos anexos sobre ausência de normalização descrevem o método de captura original; esta nota qualifica a cópia de uso.
 

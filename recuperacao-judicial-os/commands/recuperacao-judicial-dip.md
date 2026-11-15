@@ -11,4 +11,4 @@ Confirmar cliente/polo e conflitos antes de produzir. AJ fora do recorte; RJ de 
 
 Ao final, inclusive em atalho/saída bloqueada, executar `anti-alucinacao-recuperacao-judicial` → `validador-recuperacao-judicial` → `suprema-corte-recuperacao-judicial`, com R1 fatos/polo/fase/provas, R2 fundamentos/redação/remissões, R3 documentos/cálculos/condições e R4 completude/fronteiras/sigilo/revisão humana. Controle ausente, não executado ou pendência impeditiva gera REVISÃO PENDENTE e bloqueia entrega pronta; revisão interna não é ato de autoridade.
 
-Instruções guidance only, executadas pelo agente. Suporte: luis@sbroggio.io.
+Instruções guidance only, executadas pelo agente. Suporte: suporte@iapx.pro.

@@ -634,9 +634,9 @@
       {
         "arquivo": "INDICE.md",
         "sha256_original": "eb342d5e59c620bbc4741bf1e1412633f29ea31bb59cf0bc96c896c3d0c39a41",
-        "sha256_copia": "d4ac99a486ddc530fe381081e7d6f53f047834f7ad20783a009e687e25e6019f",
+        "sha256_copia": "bc59e4ebbeb5d5496f30025d7d8a501ae19c6164c80428aa977e9207600d1136",
         "bytes_original": 5724,
-        "bytes_copia": 6675,
+        "bytes_copia": 6563,
         "nfc_alterado": false,
         "etapa_copia": "Após correção dos metadados de proveniência NFC"
       },
@@ -754,7 +754,7 @@
         "etapa_copia": "Cópia NFC anterior à inclusão e correção dos metadados de derivação; não é hash do manifesto atual"
       }
     ],
-    "original_diretorio": "/Users/luissbroggio/AIOX-enterprise/apps/plugins-ia-combativa/_planning/recuperacao/context-draft/",
+    "original_diretorio": "<fonte-privada>/recuperacao/context-draft/",
     "equivalencia_anexos_apos_nfc": true,
     "hashes_corpos": "sha256_corpo_original: UTF-8 do corpo capturado; sha256_corpo: UTF-8 do corpo da cópia NFC"
   }

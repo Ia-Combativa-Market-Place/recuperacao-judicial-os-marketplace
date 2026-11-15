@@ -1,6 +1,6 @@
 # Recuperação Judicial OS
 
-Versão 0.1.0 · IA Combativa · Suporte: luis@sbroggio.io.
+Versão 0.1.1 · IA Combativa · Suporte: suporte@iapx.pro.
 
 Apoio ao advogado do devedor ou do credor na recuperação judicial empresarial geral: **26 skills e 17 comandos**, com corpus local, documentação de provas e fontes e minutas para revisão humana. Selecione um interesse por matéria, sem compartilhar acervos entre adversários.
 
@@ -31,4 +31,4 @@ Guarde dados em pasta privada por cliente, matéria e polo, fora do source e de 
 
 ## Licença e suporte
 
-Licença comercial de uso em [LICENCA](LICENCA). Suporte técnico: luis@sbroggio.io, por 90 dias conforme a licença. A URL de instalação indica o destino do produto; disponibilidade e sincronização dependem da publicação e verificação pelo titular.
+Licença comercial de uso em [LICENCA](LICENCA). Suporte técnico: suporte@iapx.pro, por 90 dias conforme a licença. A URL de instalação indica o destino do produto; disponibilidade e sincronização dependem da publicação e verificação pelo titular.
