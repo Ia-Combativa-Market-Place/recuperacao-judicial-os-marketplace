@@ -4,7 +4,7 @@ Apoio ao advogado do devedor ou do credor na recuperação judicial empresarial 
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/sbroggioadv/recuperacao-judicial-os-marketplace`. Instale **recuperacao-judicial-os**, abra uma conversa e execute `/recuperacao-judicial-install` para configurar; use `/recuperacao-judicial-master` com os fatos, polo, fase e documentos pertinentes.
+No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/Ia-Combativa-Market-Place/recuperacao-judicial-os-marketplace`. Instale **recuperacao-judicial-os**, abra uma conversa e execute `/recuperacao-judicial-install` para configurar; use `/recuperacao-judicial-master` com os fatos, polo, fase e documentos pertinentes.
 
 ## Escopo e limites
 
